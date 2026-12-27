@@ -1,0 +1,13 @@
+{
+  "name": "salestechresearch",
+  "displayName": "Sales Tech Research",
+  "version": "1.1.0",
+  "description": "Sourced records on sales software from Sales Tech Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for a sales cadence.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://salestechresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://salestechresearch.com/privacy/"
+}

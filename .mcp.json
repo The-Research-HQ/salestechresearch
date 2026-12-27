@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "salestechresearch": {
+      "type": "http",
+      "url": "https://salestechresearch.com/mcp"
+    }
+  }
+}
